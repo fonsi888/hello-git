@@ -1,0 +1,48 @@
+[33mcommit a11da2f27ba720a317635c760760822eef455b93[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Merge: e7831f1 b7fb0ad
+Author: Fonsi <afonzoro@gmail.com>
+Date:   Mon May 25 10:52:13 2026 +0200
+
+    Git 3 v2
+
+[33mcommit e7831f189cd1ce25b1376eb6d11f22ab5cd30f30[m
+Author: Fonsi <afonzoro@gmail.com>
+Date:   Fri May 22 10:56:33 2026 +0200
+
+    Git 3 v2
+
+[33mcommit b7fb0ad2d82818d892f122f7d20360d3017ce4e4[m[33m ([m[1;32mlogin[m[33m)[m
+Author: Fonsi <afonzoro@gmail.com>
+Date:   Fri May 22 10:51:32 2026 +0200
+
+    Git 3 v2
+
+[33mcommit 42bf56a25f1bfed7312bcf80015102f84c7f2cf4[m
+Author: Fonsi <afonzoro@gmail.com>
+Date:   Fri May 22 10:46:22 2026 +0200
+
+    Login
+
+[33mcommit b68757a792902c86a5ebd9e8b2e914707f0dca44[m
+Author: Fonsi <afonzoro@gmail.com>
+Date:   Fri May 22 10:35:25 2026 +0200
+
+    Este es mi quinto commit
+
+[33mcommit 6db91814490ce5c6e33d714343173617e14d2666[m[33m ([m[1;33mtag: [m[1;33mclase_1[m[33m)[m
+Author: Fonsi <afonzoro@gmail.com>
+Date:   Fri May 22 10:15:46 2026 +0200
+
+    Se añade el .gitignore
+
+[33mcommit dd1c1f2a0ca801402ce9c9ac18361f7b52a13852[m
+Author: Fonsi <afonzoro@gmail.com>
+Date:   Thu May 21 12:21:02 2026 +0200
+
+    Este es mi segundo commit
+
+[33mcommit f5012a9d410f82776632f7fcd95ab80ca0ac72f1[m
+Author: Fonsi <afonzoro@gmail.com>
+Date:   Thu May 21 12:15:15 2026 +0200
+
+    Este es mi primer comiit
